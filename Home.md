@@ -3,7 +3,9 @@ Welcome to DJ Cloudy Wiki page! Here you can find explanation of every single co
 
 <details>
 <summary><b>Table of contents<b></summary>
-Nothing to see now
+
+- [[Quickstart|Quickstart]]
+- [[Installing and running on your computer|Installing and running]]
 </details>
 
 <details>
