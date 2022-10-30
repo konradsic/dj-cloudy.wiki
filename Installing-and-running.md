@@ -49,7 +49,7 @@ To do that run
 ```sh
 python3 -m pip install -r requirements.txt
 ``` 
-Great! Now you can run the app (Read the "Running the bot" section
+Great! Now you can run the app (Read the "Running the bot" section)
 
 # Running the bot
 > If you didn't do that yet go to the "Installing" section
