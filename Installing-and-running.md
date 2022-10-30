@@ -20,6 +20,7 @@ To install Python go to https://www.python.org/downloads/release/python-3913/ an
 
 ### Step two: clone the repository
 > To clone this repository you need to install git first, but I am not going to explain everything like that here
+
 To clone the repository locally run
 ```sh
 git clone https://github.com/konradsic/dj-cloudy
