@@ -1,17 +1,17 @@
 # Installing
 To install the bot you should install Python first. You should also install all other dependencies that are listed in `requirements.txt`. A list of them is shown below
 
-| # | Name            | Used version* |
-|---|-------------|---------------|
-|1. | discord  | 2.0.0 |
-|2. | wavelink | 1.3.3 |
-|3. | pyfiglet | 0.8.post1 |
-|4. | asyncio  | 3.4.3 |
-|5. | urllib3 | 1.26.12 |
-|6. | click | 8.1.3 |
-|7. | colorama | 0.4.6 |
-|8. | request | 2.28.1 |
-|9. | lyricsgenius | 3.0.1 |
+| # | Name            | Used version* | Description / What is it for | Required |
+|---|-------------|---------------|------------|----------|
+|1. | discord  | 2.0.0 | Discord API handler - need it to work | ✅ |
+|2. | wavelink | 1.3.3 | Lavalink server requests + music | ✅ |
+|3. | pyfiglet | 0.8.post1 | Showing fancy figlet at beginning | ✅ | 
+|4. | asyncio  | 3.4.3 | Asynchronous tasks, starting nodes etc. | ✅
+|5. | urllib3 | 1.26.12 | discord.py's dependency for discord API reuqests | ✅ |
+|6. | click | 8.1.3 | Terminal argument parsing | ❌ |
+|7. | colorama | 0.4.6 | Fancy colorful in-terminal text | ✅ |  
+|8. | requests | 2.28.1 | Requesting data from HTTP(s) pages | ✅ |
+|9. | lyricsgenius | 3.0.1 | For lyrics functionality |  ✅ / ❌ |
 
 *: Used version means on what version of the package the bot was tested. You should use it, other version may cause bot to unexceptedly crash
 
